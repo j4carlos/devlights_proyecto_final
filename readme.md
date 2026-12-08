@@ -7,14 +7,16 @@ Proyecto final del bootcamp 5 de devlight, base de datos transaccional **Library
 ```text
 devlights_proyecto_final/
 ├── .env.example
+├── .requirements.txt
 ├── .gitignore
 ├── docker-compose.yml
 ├── README.md
+├── .venv/
 ├── db/
 │   └── init/
 │       └── library-lending-v4-sql-postgres.sql
 └── scripts/
-    └── expand_montecarlo.py -por agregar
+    └── expand_montecarlo.py
 ```
 
 ### Descripción de componentes
