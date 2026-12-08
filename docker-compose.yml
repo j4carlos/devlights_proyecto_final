@@ -38,12 +38,6 @@ services:
     container_name: my_metabase_library
     restart: unless-stopped
     environment:
-      MB_DB_TYPE: postgres
-      MB_DB_DBNAME: ${MB_DB_DBNAME}
-      MB_DB_PORT: 5432
-      MB_DB_USER: ${POSTGRES_USER}
-      MB_DB_PASS: ${POSTGRES_PASSWORD}
-      MB_DB_HOST: postgres-db
       JAVA_TOOL_OPTIONS: "-Xmx768m"
     ports:
       - "${METABASE_PORT}:3000"
