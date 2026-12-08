@@ -14,7 +14,7 @@ devlights_proyecto_final/
 │   └── init/
 │       └── library-lending-v4-sql-postgres.sql
 └── scripts/
-    └── expand_montecarlo.py
+    └── expand_montecarlo.py -por agregar
 ```
 
 ### Descripción de componentes
