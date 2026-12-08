@@ -23,6 +23,29 @@ devlights_proyecto_final/
 * **`db/init/`**: Scripts SQL de inicialización automática ejecutados al crear el volumen de PostgreSQL por primera vez.
 * **`scripts/`**: Scripts en Python para la generación de carga transaccional mediante simulación Monte Carlo y procesos ETL.
 
+## Entorno Python y ampliación de datos
+
+1. Crear y activar el entorno virtual:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+   En powershell
+   ```
+   .venv\Scripts\Activate.ps1
+   ```
+
+2. Instalar dependencias
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Cargar variables de entorno y ejecutar simulacion Monte Carlo:
+   ```bash
+   set -a && source .env && set +a
+   python scripts/expand_montecarlo.py
+   ```
+
 ## Inicio Rápido (Local)
 
 1. Copiar la plantilla de variables de entorno y completar credenciales:
@@ -34,5 +57,5 @@ devlights_proyecto_final/
    docker compose up -d
    ```
 3. Acceder a los servicios:
-   * **Metabase:** `http://localhost:3000`
-   * **pgAdmin:** `http://localhost:5050`
+   * **Metabase:** `http://localhost:3001`
+   * **pgAdmin:** `http://localhost:8081`
