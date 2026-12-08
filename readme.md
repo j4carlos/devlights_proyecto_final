@@ -7,10 +7,10 @@ Proyecto final del bootcamp 5 de devlight, base de datos transaccional **Library
 ```text
 devlights_proyecto_final/
 ├── .env.example
-├── .requirements.txt
 ├── .gitignore
 ├── docker-compose.yml
 ├── README.md
+├── requirements.txt
 ├── .venv/
 ├── db/
 │   └── init/
