@@ -1,11 +1,11 @@
-# Sistema de Gestión y Análisis de Préstamos de Biblioteca (TP Ingeniería de Datos)
+# Sistema de Gestión y Análisis de Préstamos de Biblioteca
 
 Proyecto final del bootcamp 5 de devlight, base de datos transaccional **Library Lending**. El proyecto abarca la ingesta y ampliación realista de datos operativos (OLTP) mediante simulación Monte Carlo, la transformación (ETL) hacia un modelo estrella analítico (OLAP) en un esquema separado dentro de PostgreSQL, y la visualización de KPIs de gestión en Metabase, todo orquestado con Docker.
 
 ## Estructura del Repositorio
 
 ```text
-library-tp-dataeng/
+devlights_proyecto_final/
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
