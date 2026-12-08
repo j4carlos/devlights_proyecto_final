@@ -49,8 +49,8 @@ services:
 
 volumes:
   pgdata:
-    name: pgdata
+    name: library_pgdata
   pgadmin_data:
-    name: pgadmin_data
+    name: library_pgadmin_data
   metabase_data:
-    name: metabase_data
+    name: library_metabase_data
