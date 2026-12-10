@@ -15,8 +15,8 @@ PostgreSQL.
 import os
 import numpy as np
 import pandas as pd
-import psycopg2
-from psycopg2.extras import execute_values
+import psycopg2 # type: ignore
+from psycopg2.extras import execute_values # pyright: ignore[reportMissingModuleSource]
 
 
 def get_connection():
