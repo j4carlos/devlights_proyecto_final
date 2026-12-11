@@ -15,6 +15,8 @@ devlights_proyecto_final/
 ├── db/
 │   └── init/
 │       └── library-lending-v4-sql-postgres.sql
+│   └── olap/
+│       └── star_schema_ctas.sql
 └── scripts/
     └── expand_montecarlo.py
 ```
