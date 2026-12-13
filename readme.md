@@ -34,7 +34,7 @@ El flujo de datos sigue una arquitectura de extremo a extremo dividida en cuatro
 │   └── olap/
 │       └── galaxy_schema.sql  # Script CTAS para generar el esquema galaxia (olap)
 ├── reports/
-│       └── informe.pdf        # informe
+│       └── informe.docx       # informe
 │       └── presentacion.pdf   # presentacion
 ├── scripts/
 │   └── expand_montecarlo.py   # Generación sintética de préstamos y reservas
