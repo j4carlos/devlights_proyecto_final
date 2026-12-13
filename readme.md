@@ -35,6 +35,7 @@ El flujo de datos sigue una arquitectura de extremo a extremo dividida en cuatro
 │       └── galaxy_schema.sql  # Script CTAS para generar el esquema galaxia (olap)
 ├── scripts/
 │   └── expand_montecarlo.py   # Generación sintética de préstamos y reservas
+├── .env.example               # Archivo de guia para crear .env
 ├── docker-compose.yml         # Definición de servicios (PostgreSQL, pgAdmin, Metabase)
 ├── requirements.txt           # Dependencias de Python
 ├── README.md                  # Vista general del proyecto (este archivo)
@@ -48,7 +49,7 @@ El flujo de datos sigue una arquitectura de extremo a extremo dividida en cuatro
 
 Para reproducir el entorno completo desde cero (tanto en local como en servidor), los pasos siguen un orden estricto de dependencias:
 
-1. **Infraestructura:** Levantar los contenedores con `docker compose up -d` y verificar que PostgreSQL acepte conexiones.
+1. **Infraestructura:** Crear el archivo `.env` con el `.env.example` de guia, levantar los contenedores con `docker compose up -d` y verificar que PostgreSQL acepte conexiones.
 2. **Esquema Base (OLTP):** Ejecutar el script SQL inicial para crear las tablas transaccionales en `public`.
 3. **Expansión de Datos:** Crear y activar un entorno virtual (`.venv`), cargar variables de entorno (`.env`) y ejecutar `python scripts/expand_montecarlo.py`.
 4. **Modelo Dimensional (OLAP):** Ejecutar `db/olap/galaxy_schema.sql` para materializar las dimensiones y tablas de hechos en el esquema `olap`.
