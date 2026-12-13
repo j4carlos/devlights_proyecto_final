@@ -35,7 +35,6 @@ El flujo de datos sigue una arquitectura de extremo a extremo dividida en cuatro
 │       └── galaxy_schema.sql  # Script CTAS para generar el esquema galaxia (olap)
 ├── scripts/
 │   └── expand_montecarlo.py   # Generación sintética de préstamos y reservas
-├── queries/                   # Consultas analíticas validadas (P1–P6) sobre el modelo OLAP
 ├── docker-compose.yml         # Definición de servicios (PostgreSQL, pgAdmin, Metabase)
 ├── requirements.txt           # Dependencias de Python
 ├── README.md                  # Vista general del proyecto (este archivo)
