@@ -69,7 +69,7 @@ Para reproducir el entorno completo desde cero (tanto en local como en servidor)
 ## 6. Documentación Complementaria
 
 * **Despliegue y ejecución local:** Consultar [`local.md`](./local.md) para instrucciones detalladas de variables de entorno, Docker y puesta en marcha en desarrollo.
-* **Diccionario de métricas y tablero BI:** Consultar [`DASHBOARD.md`](./DASHBOARD.md) para el detalle técnico de cada visualización, fórmulas de KPIs y consultas SQL asociadas.
+* **Diccionario de métricas y tablero BI:** Consultar [`dashboard.md`](./dashboard.md) para el detalle técnico de cada visualización, fórmulas de KPIs y consultas SQL asociadas.
 
 ---
 
